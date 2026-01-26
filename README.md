@@ -92,6 +92,8 @@ reference comparison :
 
 
 Intevivew Quesctions :-
+
+1)
   Object[] arr={10,"Parth"," ",0,false};
         List<Object> list = new ArrayList<>();
 
@@ -101,6 +103,25 @@ Intevivew Quesctions :-
            }
        }
        System.out.println(list);
+
+  1) in java Strem Version 
+       Object[] result=Arrays.stream(arr)
+               .filter(o ->!(o instanceof Boolean && o.equals(false)))
+               .toArray();
+
+
+2)
+       System.out.println(Arrays.toString(result));
+        int [] arr1= {8,3,4,6,2,5};
+        int target=7;
+        for(int i=0;i<arr1.length-1;i++){
+            for(int j=1+i;j<arr.length;j++) {
+                if(arr1[i]+arr1[j]==target){
+                    System.out.println(arr1[i] +" "+arr1[j]);
+                }
+            }
+        }
+
 
 
 
