@@ -91,6 +91,20 @@ reference comparison :
 
 
 
+Intevivew Quesctions :-
+  Object[] arr={10,"Parth"," ",0,false};
+        List<Object> list = new ArrayList<>();
+
+  for (Object o:arr){
+           if(!(o instanceof Boolean && o.equals(false))){
+               list.add(o);
+           }
+       }
+       System.out.println(list);
+
+
+
+
 
 
 
